@@ -1,0 +1,3 @@
+# Reading Notes
+
+Work in process...

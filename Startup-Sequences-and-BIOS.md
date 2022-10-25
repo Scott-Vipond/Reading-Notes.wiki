@@ -1,4 +1,4 @@
-# Startup sequences and BIOS
+Startup sequences and BIOS
 
 Acronyms and acronyms, welcome to another discussion of computers and their components.  The BIOS (basic input output system) and CMOS (complementary metal oxide semiconductor) are some of the most basic parts of a computer.
 

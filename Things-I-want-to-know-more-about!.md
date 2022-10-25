@@ -1,5 +1,3 @@
-
-
 Can you create a virus that will "flash" the BIOS on start up and overwrite the instruction?
 
 Do Chromebooks require a POST that identifies WiFi or other internet signal as most of the programs are not stored locally?

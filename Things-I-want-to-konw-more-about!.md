@@ -1,4 +1,4 @@
-# Things I want to know more about!
+
 
 Can you create a virus that will "flash" the BIOS on start up and overwrite the instruction?
 

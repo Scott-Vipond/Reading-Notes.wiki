@@ -1,0 +1,8 @@
+#Things I want to know more about!
+
+Can you create a virus that will "flash" the BIOS on start up and overwrite the instruction?
+
+Do Chromebooks require a POST that identifies WiFi or other internet signal as most of the programs are not stored locally?
+
+What is the best security approach to home and work PCs utilizing the CMOS password?
+

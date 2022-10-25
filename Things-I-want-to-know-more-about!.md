@@ -4,3 +4,9 @@ Do Chromebooks require a POST that identifies WiFi or other internet signal as m
 
 What is the best security approach to home and work PCs utilizing the CMOS password?
 
+How to customize Ubuntu and navigate the OS comfortably!
+
+How do install Minecraft on my Lab Kit because I have never played the game!
+
+
+

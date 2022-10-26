@@ -10,5 +10,7 @@ How do install Minecraft on my Lab Kit because I have never played the game!
 
 What are the most used Linux command line functions for cyber security professionals?
 
+What uses can I find for my old Linksys WRT54GL and 1900AC routers?
+
 
 

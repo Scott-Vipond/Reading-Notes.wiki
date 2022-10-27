@@ -16,5 +16,7 @@ How to work the command line with VSCode!
 
 How to seamlessly git clone and repost my TOC in my GitHub wiki!
 
+What are the common command prompt commands necessary for a successful IT professional?
+
 
 

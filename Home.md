@@ -7,5 +7,6 @@ Table of Contents
 - [Class 06](./The-WRT54GL---router-with-longevity!.md)
 - [Class 07](./SSH-and-RDP---remote-from-anywhere.md)
 - [Class 08](./What-is-an-ISO-file?.md)
-- [Class 09]
+- [Class 09](./Command-Prompt%3A-What-It-Is-and-How-to-Use-It.md)
 - [Class 10]
+- [Things I want to know more about!](./Things-I-want-to-know-more-about!.md)

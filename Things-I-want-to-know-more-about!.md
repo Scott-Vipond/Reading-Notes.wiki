@@ -12,5 +12,9 @@ What are the most used Linux command line functions for cyber security professio
 
 What uses can I find for my old Linksys WRT54GL and 1900AC routers?
 
+How to work the command line with VSCode!
+
+How to seamlessly git clone and repost my TOC in my GitHub wiki!
+
 
 

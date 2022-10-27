@@ -6,6 +6,6 @@ Table of Contents
 - [Class 05](./Installing-Virtualbox-with-Linux-Terminal.md)
 - [Class 06](./The-WRT54GL---router-with-longevity!.md)
 - [Class 07](./SSH-and-RDP---remote-from-anywhere.md)
-- [Class 08]
+- [Class 08](./What-is-an-ISO-file?.md)
 - [Class 09]
 - [Class 10]

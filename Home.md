@@ -1,4 +1,5 @@
 Table of Contents
+- [OPS-102]
 - [Class 01](./The-Big-Hack---China's-Spy-Chip.md)
 - [Class 02](./How-to-build-a-computer.md)
 - [Class 03](./Startup-Sequences-and-BIOS.md)
@@ -8,6 +9,6 @@ Table of Contents
 - [Class 07](./SSH-and-RDP---remote-from-anywhere.md)
 - [Class 08](./What-is-an-ISO-file?.md)
 - [Class 09](./Command-Prompt%3A-What-It-Is-and-How-to-Use-It.md)
-- [Class 10]
 - [Things I want to know more about!](./Things-I-want-to-know-more-about!.md)
-- [OPS-201][Class 01]
+- [OPS-201]
+- [Class 01]

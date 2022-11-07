@@ -1,5 +1,5 @@
 Table of Contents
-- [OPS-102]
+- OPS-102
 - [Class 01](./The-Big-Hack---China's-Spy-Chip.md)
 - [Class 02](./How-to-build-a-computer.md)
 - [Class 03](./Startup-Sequences-and-BIOS.md)

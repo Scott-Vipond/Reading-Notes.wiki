@@ -12,5 +12,5 @@ Table of Contents
 - [Class 08](./What-is-an-ISO-file?.md)
 - [Class 09](./Command-Prompt%3A-What-It-Is-and-How-to-Use-It.md)
 
-- [OPS-201]
+- OPS-201
 - [Class 01](./Backup-Your-System.md)

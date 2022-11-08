@@ -1,8 +1,8 @@
 Table of Contents for Code Fellows Reading Assignments
-- [Things I want to know more about!](./Things-I-want-to-know-more-about!.md)
+- # [Things I want to know more about!](./Things-I-want-to-know-more-about!.md)
 
-- ## OPS-102 Readings
-- ### [Class 01](./The-Big-Hack---China's-Spy-Chip.md)
+- # OPS-102 Readings
+- [Class 01](./The-Big-Hack---China's-Spy-Chip.md)
 - [Class 02](./How-to-build-a-computer.md)
 - [Class 03](./Startup-Sequences-and-BIOS.md)
 - [Class 04](./Installing-Ubunto-Linux.md)
@@ -12,6 +12,6 @@ Table of Contents for Code Fellows Reading Assignments
 - [Class 08](./What-is-an-ISO-file?.md)
 - [Class 09](./Command-Prompt%3A-What-It-Is-and-How-to-Use-It.md)
 
-- OPS-201 Readings
+- # OPS-201 Readings
 - [Class 01](./Backup-Your-System.md)
 - [Class 02](./Dev-Tools.md)

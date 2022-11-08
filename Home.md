@@ -1,9 +1,9 @@
 Table of Contents for Code Fellows Reading Assignments
 - [Things I want to know more about!](./Things-I-want-to-know-more-about!.md)
 
-- OPS-102 Readings
-- [Class 01](./The-Big-Hack---China's-Spy-Chip.md)
-- ## [Class 02](./How-to-build-a-computer.md)
+- ## OPS-102 Readings
+- ### [Class 01](./The-Big-Hack---China's-Spy-Chip.md)
+- [Class 02](./How-to-build-a-computer.md)
 - [Class 03](./Startup-Sequences-and-BIOS.md)
 - [Class 04](./Installing-Ubunto-Linux.md)
 - [Class 05](./Installing-Virtualbox-with-Linux-Terminal.md)

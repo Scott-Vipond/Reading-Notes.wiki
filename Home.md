@@ -1,5 +1,4 @@
-// Learning to create a dynamic table of contents for Code Fellows reading assignments
-Table of Contents
+Table of Contents for Code Fellows Reading Assignments
 - [Things I want to know more about!](./Things-I-want-to-know-more-about!.md)
 
 - OPS-102 Readings

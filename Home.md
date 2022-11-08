@@ -15,3 +15,4 @@ Table of Contents for Code Fellows Reading Assignments
 # OPS-201 Readings
 - [Class 01](./Backup-Your-System.md)
 - [Class 02](./Dev-Tools.md)
+- [Class 03](./Issue-Tracking-Systems.md)

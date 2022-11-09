@@ -16,3 +16,4 @@ Table of Contents for Code Fellows Reading Assignments
 - [Class 01](./Backup-Your-System.md)
 - [Class 02](./Dev-Tools.md)
 - [Class 03](./Issue-Tracking-Systems.md)
+- [Class 04](./Troubleshooting-Techniques.md)

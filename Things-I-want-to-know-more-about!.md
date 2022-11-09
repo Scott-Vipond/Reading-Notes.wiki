@@ -22,5 +22,6 @@ Becoming familiar with command line navigation and scripting for automation!
 
 What are the common command prompt commands necessary for a successful IT professional?
 
+How to add arguments to functions and general coding in bash!
 
 

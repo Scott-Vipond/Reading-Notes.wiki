@@ -17,3 +17,4 @@ Table of Contents for Code Fellows Reading Assignments
 - [Class 02](./Dev-Tools.md)
 - [Class 03](./Issue-Tracking-Systems.md)
 - [Class 04](./Troubleshooting-Techniques.md)
+- [Class 05](Windows-Command-Line-Tools.md)

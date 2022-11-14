@@ -19,3 +19,4 @@ Table of Contents for Code Fellows Reading Assignments
 - [Class 04](./Troubleshooting-Techniques.md)
 - [Class 05](Windows-Command-Line-Tools.md)
 - [Class 06](./Windows-Security-Center.md)
+- [Class 07](./PowerShell.md)

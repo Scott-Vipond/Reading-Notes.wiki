@@ -21,3 +21,4 @@ Table of Contents for Code Fellows Reading Assignments
 - [Class 06](./Windows-Security-Center.md)
 - [Class 07](./PowerShell.md)
 - [Class 08](./System-Log-Analysis-Registry.md)
+- [Class 09](./Workstation-Deployment-SOP.md)

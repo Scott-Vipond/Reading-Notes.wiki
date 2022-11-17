@@ -22,3 +22,4 @@ Table of Contents for Code Fellows Reading Assignments
 - [Class 07](./PowerShell.md)
 - [Class 08](./System-Log-Analysis-Registry.md)
 - [Class 09](./Workstation-Deployment-SOP.md)
+- [Class 10](./Imaging-Backup-Recovery.md)

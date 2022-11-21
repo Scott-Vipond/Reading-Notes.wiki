@@ -23,3 +23,4 @@ Table of Contents for Code Fellows Reading Assignments
 - [Class 08](./System-Log-Analysis-Registry.md)
 - [Class 09](./Workstation-Deployment-SOP.md)
 - [Class 10](./Imaging-Backup-Recovery.md)
+- [Class 11](./Data-Restoration-Repair-Disposal.md)

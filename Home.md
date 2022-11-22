@@ -25,3 +25,4 @@ Table of Contents for Code Fellows Reading Assignments
 - [Class 10](./Imaging-Backup-Recovery.md)
 - [Class 11](./Data-Restoration-Repair-Disposal.md)
 - [Class 12](./Virtualizing-a-Router-with-pfSense.md)
+- [Class 13](./Cloud-Virtualization-with-AWS.md)

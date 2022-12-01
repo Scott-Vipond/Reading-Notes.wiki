@@ -13,7 +13,7 @@ Table of Contents for Code Fellows Reading Assignments
 - [Class 09](./Command-Prompt%3A-What-It-Is-and-How-to-Use-It.md)
 
 # OPS-201 Readings
-- [Class 01](https://github.com/Scott-Vipond/Reading-Notes.wiki/Backup-Your-System.md)
+- [Class 01](https://github.com/Scott-Vipond/Reading-Notes/wiki/Backup-Your-System)
 - [Class 02](./Dev-Tools.md)
 - [Class 03](./Issue-Tracking-Systems.md)
 - [Class 04](./Troubleshooting-Techniques.md)

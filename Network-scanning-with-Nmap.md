@@ -11,4 +11,5 @@ Network professionals should run port scans periodically on their network to ens
 
 ### Reading
 •	[What is a Port Scanner and How Does it Work?](https://www.varonis.com/blog/port-scanning-techniques)
+
 •	[Common Ports](https://www.professormesser.com/network-plus/n10-008/n10-008-video/common-ports-n10-008/)

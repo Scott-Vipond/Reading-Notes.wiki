@@ -29,3 +29,4 @@ Table of Contents for Code Fellows Reading Assignments
 - [Class 14](https://github.com/Scott-Vipond/Reading-Notes/wiki/Malware-Remediation-Tools-and-Techniques)
 
 # OPS-301 Readings
+- [Class 01](https://gitnub.com/Scott-Vipond/Reading-Notes.wiki/Network-Traffic-Analysis-with-Wireshark)

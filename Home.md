@@ -30,3 +30,4 @@ Table of Contents for Code Fellows Reading Assignments
 
 # OPS-301 Readings
 - [Class 01](https://github.com/Scott-Vipond/Reading-Notes/wiki/Network-Traffic-Analysis-with-Wireshark)
+- [Class 02](https://github.com/Scott-Vipond/Reading-Notes/wiki/Network-scanning-with-Nmap)

@@ -32,3 +32,4 @@ Table of Contents for Code Fellows Reading Assignments
 - [Class 01](https://github.com/Scott-Vipond/Reading-Notes/wiki/Network-Traffic-Analysis-with-Wireshark)
 - [Class 02](https://github.com/Scott-Vipond/Reading-Notes/wiki/Network-scanning-with-Nmap)
 - [Class 03](https://github.com/Scott-Vipond/Reading-Notes/wiki/Network-Segmentation)
+- [Class 04](https://github.com/Scott-Vipond/Reading-Notes/wiki/Routing)

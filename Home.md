@@ -33,3 +33,4 @@ Table of Contents for Code Fellows Reading Assignments
 - [Class 02](https://github.com/Scott-Vipond/Reading-Notes/wiki/Network-scanning-with-Nmap)
 - [Class 03](https://github.com/Scott-Vipond/Reading-Notes/wiki/Network-Segmentation)
 - [Class 04](https://github.com/Scott-Vipond/Reading-Notes/wiki/Routing)
+- [Class 05](https:..github.com/Scott-Vipond/Reading-Notes/wiki/VPN-Tunnel)
